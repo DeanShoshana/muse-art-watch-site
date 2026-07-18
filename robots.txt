@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://deanshoshana.github.io/muse-art-watch-site/sitemap.xml
